@@ -1,0 +1,9 @@
+{
+  "appId": "com.mahmoud.hospitalapp",
+  "appName": "Hospital Appointment",
+  "webDir": "www",
+  "server": {
+    "url": "https://MahmoudAhmed1.pythonanywhere.com",
+    "cleartext": false
+  }
+}
